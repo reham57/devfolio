@@ -1,0 +1,135 @@
+/*es */
+@media screen and (min-width: 40px) {
+  .es-100 {
+    width: 100%;
+  }
+
+  .es-50 {
+    width: 50%;
+  }
+
+  .es-33 {
+    width: 33.3333%;
+  }
+  
+  .es-25 {
+    width: 25%;
+  }
+    .icon i{
+    display: block;
+  }
+  .navbar ul{
+    display: none;
+}
+}
+/* sm */
+@media screen and (min-width: 640px) {
+  .sm-100 {
+    width: 100%;
+  }
+
+  .sm-50 {
+    width: 50%;
+  }
+
+  .sm-33 {
+    width: 33.3333%;
+  }
+  
+  .sm-25 {
+    width: 25%;
+  }
+}
+
+/* md */
+@media screen and (min-width: 768px) {
+  .md-100 {
+    width: 100%;
+  }
+
+  .md-50 {
+    width: 50%;
+  }
+
+  .md-33 {
+    width: 33.3333%;
+  }
+
+  .md-25 {
+    width: 25%;
+  }
+  .home h1{
+    font-size: 72px;
+    
+}
+.home p::after{
+    font-size: 40px;
+}
+}
+
+
+/* lg */
+@media screen and (min-width: 1024px) {
+  .lg-100 {
+    width: 100%;
+  }
+
+  .lg-50 {
+    width: 50%;
+  }
+
+  .lg-33 {
+    width: 33.3333%;
+  }
+
+  .lg-25 {
+    width: 25%;
+  }
+    .navbar .icon i{
+    display: none;
+  }
+  .navbar ul{
+    display: flex;
+}
+.home , .counter , .scroll{
+    background-attachment: fixed;
+}
+.count-icon i{
+    line-height: 2.7;
+}
+.scroll p{
+    padding-inline: 8rem;
+}
+.shad{
+    width: 60px;
+    height: 60px;
+    color: #000;
+    font-size: 1rem;
+}
+.links ul li a div i{
+    font-size: 28px;
+    line-height: 2.2;
+}
+}
+
+/* xl */
+@media screen and (min-width: 1280px) {
+  .xl-100 {
+    width: 100%;
+  }
+
+  .xl-50 {
+    width: 50%;
+  }
+
+  .xl-33 {
+    width: 33.3333%;
+  }
+
+  .xl-25 {
+    width: 25%;
+  }
+  .scroll p{
+    padding-inline: 19rem;
+}
+}
